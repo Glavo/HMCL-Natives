@@ -672,6 +672,14 @@ fun generate(): Map<String, Map<String, MavenLibrary?>> = mapOf(
             )
         }
 
+        // MultiMC's LWJGL 3.3.1 component selects natives-macos for both Intel and Apple Silicon.
+        for (lib in LWJGL.base0) {
+            redirect(
+                "$lib:3.3.1:natives",
+                mavenLibrary("$lib:3.3.1:natives-macos-arm64", repo = MavenRepo.MOJANG)
+            )
+        }
+
         redirect(
             "ca.weblite:java-objc-bridge:1.0.0",
             mavenLibrary("org.glavo.hmcl.mmachina:java-objc-bridge:1.1.0-mmachina.1")
