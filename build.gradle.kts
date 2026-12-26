@@ -175,6 +175,7 @@ fun generate(): Map<String, Map<String, MavenLibrary?>> = mapOf(
             if (lib != LWJGL.VULKAN)
                 redirect("$lib:3.4.1:natives-linux", mavenLibrary("$lib:3.4.1:natives-linux-arm64"))
         }
+        redirect("${LWJGL.FREETYPE}:3.4.1-mojang-2.15.0.3", mavenLibrary("${LWJGL.FREETYPE}:3.4.1"))
         redirect("${LWJGL.FREETYPE}:3.4.1-mojang-2.15.0.3:natives-linux", mavenLibrary("${LWJGL.FREETYPE}:3.4.1:natives-linux-arm64"))
 
         // Minecraft 26.3-snapshot-5~26.3-snapshot-9
@@ -188,6 +189,7 @@ fun generate(): Map<String, Map<String, MavenLibrary?>> = mapOf(
             if (lib != LWJGL.VULKAN)
                 redirect("$lib:3.4.3:natives-linux", mavenLibrary("$lib:3.4.3:natives-linux-arm64"))
         }
+        redirect("${LWJGL.FREETYPE}:3.4.3-mojang-2.15.0", mavenLibrary("${LWJGL.FREETYPE}:3.4.3"))
         redirect("${LWJGL.FREETYPE}:3.4.3-mojang-2.15.0:natives-linux", mavenLibrary("${LWJGL.FREETYPE}:3.4.3:natives-linux-arm64"))
 
         // Minecraft 1.6~1.12
@@ -405,6 +407,7 @@ fun generate(): Map<String, Map<String, MavenLibrary?>> = mapOf(
             else if (lib != LWJGL.VULKAN)
                 redirectToEmpty("$lib:3.4.1:natives-linux")
         }
+        redirect("${LWJGL.FREETYPE}:3.4.1-mojang-2.15.0.3", mavenLibrary("${LWJGL.FREETYPE}:3.4.1"))
         redirectToEmpty("${LWJGL.FREETYPE}:3.4.1-mojang-2.15.0.3:natives-linux")
 
         // Minecraft 26.3-snapshot-5~26.3-snapshot-9
@@ -547,6 +550,7 @@ fun generate(): Map<String, Map<String, MavenLibrary?>> = mapOf(
                 redirect("$lib:3.4.1:natives-linux", mavenLibrary("$lib:3.4.1:natives-linux-riscv64"))
             }
         }
+        redirect("${LWJGL.FREETYPE}:3.4.1-mojang-2.15.0.3", mavenLibrary("${LWJGL.FREETYPE}:3.4.1"))
         redirect("${LWJGL.FREETYPE}:3.4.1-mojang-2.15.0.3:natives-linux", mavenLibrary("${LWJGL.FREETYPE}:3.4.1:natives-linux-riscv64"))
 
         // Minecraft 26.3-snapshot-5~26.3-snapshot-9
@@ -560,6 +564,7 @@ fun generate(): Map<String, Map<String, MavenLibrary?>> = mapOf(
             if (lib != LWJGL.VULKAN)
                 redirect("$lib:3.4.3:natives-linux", mavenLibrary("$lib:3.4.3:natives-linux-riscv64"))
         }
+        redirect("${LWJGL.FREETYPE}:3.4.3-mojang-2.15.0", mavenLibrary("${LWJGL.FREETYPE}:3.4.3"))
         redirect("${LWJGL.FREETYPE}:3.4.3-mojang-2.15.0:natives-linux", mavenLibrary("${LWJGL.FREETYPE}:3.4.3:natives-linux-riscv64"))
 
         redirect("com.github.oshi:oshi-core:6.6.5", mavenLibrary("com.github.oshi:oshi-core:6.8.0"))
@@ -746,6 +751,7 @@ fun generate(): Map<String, Map<String, MavenLibrary?>> = mapOf(
                 redirect("$lib:3.4.1:natives-linux", mavenLibrary("$lib:3.4.1:natives-freebsd"))
             }
         }
+        redirect("${LWJGL.FREETYPE}:3.4.1-mojang-2.15.0.3", mavenLibrary("${LWJGL.FREETYPE}:3.4.1"))
         redirect("${LWJGL.FREETYPE}:3.4.1-mojang-2.15.0.3:natives-linux", mavenLibrary("${LWJGL.FREETYPE}:3.4.1:natives-freebsd"))
 
         // Minecraft 26.3-snapshot-5~26.3-snapshot-9
@@ -759,6 +765,7 @@ fun generate(): Map<String, Map<String, MavenLibrary?>> = mapOf(
             if (lib != LWJGL.VULKAN)
                 redirect("$lib:3.4.3:natives-linux", mavenLibrary("$lib:3.4.3:natives-freebsd"))
         }
+        redirect("${LWJGL.FREETYPE}:3.4.3-mojang-2.15.0", mavenLibrary("${LWJGL.FREETYPE}:3.4.3"))
         redirect("${LWJGL.FREETYPE}:3.4.3-mojang-2.15.0:natives-linux", mavenLibrary("${LWJGL.FREETYPE}:3.4.3:natives-freebsd"))
 
         redirectToEmpty("net.java.jinput:jinput-platform:2.0.5:natives")
